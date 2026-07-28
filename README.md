@@ -8,7 +8,8 @@ A collection of practical notebooks exploring the core concepts of LangGraph
 
 ## Graph
 
-![Graph](images/simple_graph.png)
+<img width="360" height="497" alt="simple_graph" src="https://github.com/user-attachments/assets/ac1dfb43-8d20-4313-ba9f-e3cccb78ea42" />
+
 
 ## Concepts
 
