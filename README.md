@@ -8,9 +8,7 @@ A collection of practical notebooks exploring the core concepts of LangGraph
 
 ## Graph
 
-<p align="center">
-  <img src="images/simple_graph.png" width="350">
-</p>
+![Graph](images/simple_graph.png)
 
 ## Concepts
 
