@@ -4,7 +4,7 @@ A collection of practical notebooks exploring the core concepts of LangGraph
 
 ## Notebooks
 
-- 01 - Simple Graph
+01 - Simple Graph
 
 ## Graph
 
